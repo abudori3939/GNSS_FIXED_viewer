@@ -1,0 +1,2 @@
+# GNSS_FIXED_viewer
+GNSSの各アンテナがFIXしているか確認するビューワーです。
